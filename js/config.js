@@ -17,7 +17,7 @@ window.SALTATU_CONFIG = {
      saltatueventos@gmail.com. */
   formsubmitEndpoint: "https://formsubmit.co/ajax/saltatueventos@gmail.com",
 
-  area: "Bizkaia y alrededores",
+  area: "Villagarcía de Arousa y alrededores",
   responseTime: "Te respondemos lo antes posible",
 
   /* Opcionales: déjalos vacíos si no quieres mostrarlos. */

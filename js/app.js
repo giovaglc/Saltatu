@@ -8,7 +8,7 @@
   const CFG = window.SALTATU_CONFIG || {
     email: "saltatueventos@gmail.com",
     formsubmitEndpoint: "https://formsubmit.co/ajax/saltatueventos@gmail.com",
-    area: "Bizkaia y alrededores"
+    area: "Villagarcía de Arousa y alrededores"
   };
   const PRODUCTS = window.SALTATU_PRODUCTS || [];
   const CATEGORIES = window.SALTATU_CATEGORIES || [];
