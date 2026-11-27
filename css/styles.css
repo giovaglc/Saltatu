@@ -3327,7 +3327,7 @@ p {
 
 .lightbox-figure img {
   max-width: 100%;
-  max-height: 78vh;
+  max-height: 66vh;
   margin: 0 auto;
   border-radius: 18px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
@@ -3335,11 +3335,24 @@ p {
 }
 
 .lightbox-figure figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
   margin-top: 0.8rem;
   color: #fff;
   font-family: var(--font-head);
   font-size: 1rem;
   font-weight: 600;
+}
+
+.btn--lightbox-add {
+  padding: 0.7rem 1.25rem;
+  font-size: 0.88rem;
+}
+
+.btn--lightbox-add[hidden] {
+  display: none;
 }
 
 .lightbox-figure figcaption span {

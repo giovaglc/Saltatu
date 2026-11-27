@@ -93,6 +93,7 @@
     lightbox: $("#lightbox"),
     lightboxImage: $("#lightboxImage"),
     lightboxCaption: $("#lightboxCaption"),
+    lightboxAddBtn: $("#lightboxAddBtn"),
     galleryItems: $$(".gallery-item")
   };
 
@@ -1334,6 +1335,11 @@
     els.lightboxImage.src = item.dataset.full || sourceImage?.src || "";
     els.lightboxImage.alt = sourceImage?.alt || item.dataset.title || "";
     els.lightboxCaption.innerHTML = `${escapeHTML(item.dataset.title || "")}<span>${escapeHTML(item.dataset.sub || "")}</span>`;
+    const productId = item.dataset.product || "";
+    if (els.lightboxAddBtn) {
+      els.lightboxAddBtn.hidden = !productId || !getProduct(productId);
+      els.lightboxAddBtn.dataset.product = productId;
+    }
   }
 
   function openLightbox(index) {
@@ -1537,6 +1543,10 @@
     });
     $("#lightboxPrev").addEventListener("click", () => showLightboxImage(state.galleryIndex - 1));
     $("#lightboxNext").addEventListener("click", () => showLightboxImage(state.galleryIndex + 1));
+    els.lightboxAddBtn?.addEventListener("click", () => {
+      const productId = els.lightboxAddBtn.dataset.product;
+      if (productId) addToCart(productId);
+    });
     $$("[data-close-lightbox]").forEach((button) => button.addEventListener("click", closeLightbox));
     els.lightbox.addEventListener("click", (event) => {
       if (event.target === els.lightbox) closeLightbox();

@@ -267,6 +267,116 @@ window.SALTATU_PRODUCTS = [
     ]
   },
   {
+    id: "torre-globos",
+    name: "Torre de globos",
+    category: "decoracion",
+    price: 50,
+    pricePrefix: "Desde",
+    unit: "unidad",
+    qtyUnit: "unidad",
+    image: "assets/img/globos-torre.jpg",
+    badge: "18 años",
+    badgeTone: "pink",
+    short: "Torre de globos personalizada con la edad o el motivo de la celebración.",
+    description:
+      "Torre de globos a juego con la temática de tu fiesta: números, nombres, colores y detalles personalizados. El centro de atención perfecto para la foto de cumpleaños.",
+    meta: ["Desde 50 €", "Personalizable"],
+    features: [
+      "Diseño a medida con la temática elegida",
+      "Ideal como centro de la fiesta",
+      "Se entrega montada en tu evento"
+    ],
+    cartNote: "Precio orientativo desde 50 €. Confirmamos el diseño y el importe final por email."
+  },
+  {
+    id: "arco-blanco-negro",
+    name: "Arco de globos blanco y negro",
+    category: "decoracion",
+    price: 80,
+    pricePrefix: "Desde",
+    unit: "unidad",
+    qtyUnit: "unidad",
+    image: "assets/img/globos-blanco-negro.jpg",
+    badge: "Elegante",
+    badgeTone: "purple",
+    short: "Arco blanco y negro con banderín, ideal para bodas y eventos elegantes.",
+    description:
+      "Arco de globos en blanco y negro con banderín personalizado. Una entrada elegante y muy fotogénica para bodas, comuniones y fiestas de mayores.",
+    meta: ["Desde 80 €", "Con banderín"],
+    features: [
+      "Globos blanco y negro",
+      "Banderín a juego con el evento",
+      "Perfecto para la entrada y el photo call"
+    ],
+    cartNote: "Precio orientativo desde 80 €. Confirmamos el diseño y el importe final por email."
+  },
+  {
+    id: "arco-rosa",
+    name: "Arco de globos rosa y lila",
+    category: "decoracion",
+    price: 90,
+    pricePrefix: "Desde",
+    unit: "unidad",
+    qtyUnit: "unidad",
+    image: "assets/img/globos-rosa.jpg",
+    badge: "Favorito",
+    badgeTone: "pink",
+    short: "Arco rosa y lila con números y corazones para cumpleaños inolvidables.",
+    description:
+      "Arco de globos en tonos rosa y lila con números y corazones. El marco perfecto para cumpleaños, fiestas de chicas y rincones de fotos llenos de color.",
+    meta: ["Desde 90 €", "Con números y corazones"],
+    features: [
+      "Colores rosa y lila",
+      "Números y corazones incluidos",
+      "Ideal para cumpleaños y fotos"
+    ],
+    cartNote: "Precio orientativo desde 90 €. Confirmamos el diseño y el importe final por email."
+  },
+  {
+    id: "arco-racing",
+    name: "Arco de globos racing",
+    category: "decoracion",
+    price: 110,
+    pricePrefix: "Desde",
+    unit: "unidad",
+    qtyUnit: "unidad",
+    image: "assets/img/globos-racing.jpg",
+    badge: "Temática",
+    badgeTone: "orange",
+    short: "Arco rojo, negro y plateado con detalles de carreras para los fans del motor.",
+    description:
+      "Arco de globos rojo, negro y plateado con detalles de carreras. La entrada ideal para cumpleaños temáticos de coches, motos y velocidad.",
+    meta: ["Desde 110 €", "Temática racing"],
+    features: [
+      "Globos rojo, negro y plateado",
+      "Detalles de carreras",
+      "Personalizable con el nombre del cumpleañero"
+    ],
+    cartNote: "Precio orientativo desde 110 €. Confirmamos el diseño y el importe final por email."
+  },
+  {
+    id: "arco-arcoiris",
+    name: "Arco de globos arcoíris",
+    category: "decoracion",
+    price: 80,
+    pricePrefix: "Desde",
+    unit: "unidad",
+    qtyUnit: "unidad",
+    image: "assets/img/globos-arcoiris.jpg",
+    badge: "Mucho color",
+    badgeTone: "yellow",
+    short: "Arco arcoíris en tonos lila y rosa, lleno de color y alegría.",
+    description:
+      "Arco de globos con forma de arcoíris en tonos lila y rosa. Un fondo alegre y luminoso para cumpleaños, baby showers y cualquier fiesta con color.",
+    meta: ["Desde 80 €", "Forma arcoíris"],
+    features: [
+      "Diseño en forma de arcoíris",
+      "Tonos lila y rosa",
+      "Ideal como fondo de fotos"
+    ],
+    cartNote: "Precio orientativo desde 80 €. Confirmamos el diseño y el importe final por email."
+  },
+  {
     id: "decoracion",
     name: "Decoración con globos y candy bar",
     category: "decoracion",
