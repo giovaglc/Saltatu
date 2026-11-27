@@ -74,6 +74,7 @@
     checkoutMain: $("#checkoutMain"),
     checkoutSuccess: $("#checkoutSuccess"),
     checkoutError: $("#checkoutError"),
+    checkoutErrorDetail: $("#checkoutErrorDetail"),
     checkoutSummaryItems: $("#checkoutSummaryItems"),
     checkoutTotal: $("#checkoutTotal"),
     checkoutSummaryNote: $("#checkoutSummaryNote"),
@@ -906,11 +907,14 @@
       if (result && String(result.success).toLowerCase() === "false") {
         throw new Error(result.message || "FormSubmit ha rechazado el envío.");
       }
+      if (result && String(result.success).toLowerCase() !== "true") {
+        throw new Error("El servicio de correo no ha confirmado el envío.");
+      }
 
       showSuccess(order);
     } catch (error) {
       console.error("Saltatu · No se pudo enviar la solicitud:", error);
-      showCheckoutError(order);
+      showCheckoutError(order, error?.message || "");
       showToast("No hemos podido enviar el correo automático. Te dejamos un plan B.", {
         tone: "error",
         icon: "✉️"
@@ -948,9 +952,20 @@
     return `mailto:${CFG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(order.summaryText)}`;
   }
 
-  function showCheckoutError(order) {
+  function showCheckoutError(order, detail = "") {
     els.checkoutError.hidden = false;
     els.mailtoFallback.href = buildMailto(order);
+    if (els.checkoutErrorDetail) {
+      const needsActivation = /activat|activation|confirm/i.test(detail);
+      els.checkoutErrorDetail.textContent = needsActivation
+        ? "FormSubmit todavía no está activado. Revisa la bandeja de entrada (y la carpeta de spam) de " +
+          (CFG.email || "tu correo") +
+          " y pulsa el enlace «Activate Form» que te hemos enviado. Después, vuelve a enviar la solicitud."
+        : detail
+          ? `Detalle: ${detail}`
+          : "";
+      els.checkoutErrorDetail.hidden = !els.checkoutErrorDetail.textContent;
+    }
     els.checkoutError.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "nearest" });
   }
 
@@ -1011,6 +1026,10 @@
     els.checkoutSteps.hidden = false;
     els.checkoutSuccess.hidden = true;
     els.checkoutError.hidden = true;
+    if (els.checkoutErrorDetail) {
+      els.checkoutErrorDetail.hidden = true;
+      els.checkoutErrorDetail.textContent = "";
+    }
     els.mailtoFallback.removeAttribute("href");
     setDateMin();
     updateStepUI();
