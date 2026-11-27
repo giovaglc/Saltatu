@@ -880,7 +880,28 @@
     els.checkoutError.hidden = true;
     setLoading(true);
 
-    const endpoint = CFG.formsubmitEndpoint || `https://formsubmit.co/ajax/${encodeURIComponent(CFG.email)}`;
+    const accessKey = String(CFG.web3formsAccessKey || "").trim();
+    const useWeb3Forms = Boolean(accessKey) && !/YOUR_ACCESS|AQUÍ|AQUI/i.test(accessKey);
+    const endpoint = useWeb3Forms
+      ? CFG.web3formsEndpoint || "https://api.web3forms.com/submit"
+      : CFG.formsubmitEndpoint || `https://formsubmit.co/ajax/${encodeURIComponent(CFG.email)}`;
+
+    let payload = order.payload;
+    if (useWeb3Forms) {
+      const fields = {};
+      Object.entries(order.payload).forEach(([key, value]) => {
+        if (!key.startsWith("_")) fields[key] = value;
+      });
+      payload = {
+        access_key: accessKey,
+        subject: order.payload._subject || `Nueva solicitud Saltatu · ${order.reference}`,
+        from_name: "Web Saltatu",
+        replyto: data.email,
+        botcheck: data._honey || "",
+        ...fields
+      };
+    }
+
     const controller = new AbortController();
     const timeout = window.setTimeout(() => controller.abort(), 18000);
 
@@ -891,7 +912,7 @@
           "Content-Type": "application/json",
           Accept: "application/json"
         },
-        body: JSON.stringify(order.payload),
+        body: JSON.stringify(payload),
         signal: controller.signal
       });
 
@@ -904,12 +925,8 @@
         result = null;
       }
 
-      if (result && String(result.success).toLowerCase() === "false") {
-        throw new Error(result.message || "FormSubmit ha rechazado el envío.");
-      }
-      if (result && String(result.success).toLowerCase() !== "true") {
-        throw new Error("El servicio de correo no ha confirmado el envío.");
-      }
+      const ok = result && (result.success === true || String(result.success).toLowerCase() === "true");
+      if (!ok) throw new Error(result?.message || "El servicio de correo no ha confirmado el envío.");
 
       showSuccess(order);
     } catch (error) {

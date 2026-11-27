@@ -6,9 +6,15 @@ window.SALTATU_CONFIG = {
   brand: "Saltatu",
   email: "saltatueventos@gmail.com",
 
-  /* FormSubmit envía el formulario a tu correo sin necesidad de servidor.
-     La primera vez tendrás que activar el correo desde el enlace que
-     recibirás en saltatueventos@gmail.com. */
+  /* Proveedor principal: Web3Forms (gratuito, 250 envíos/mes, sin activación
+     adicional). Pega aquí el access_key que recibirás en
+     saltatueventos@gmail.com al crear el formulario en https://web3forms.com/ */
+  web3formsAccessKey: "",
+  web3formsEndpoint: "https://api.web3forms.com/submit",
+
+  /* Respaldo: FormSubmit. Se usa solo si no hay clave de Web3Forms.
+     Requiere activar una vez el enlace "Activate Form" que envía a
+     saltatueventos@gmail.com. */
   formsubmitEndpoint: "https://formsubmit.co/ajax/saltatueventos@gmail.com",
 
   area: "Bizkaia y alrededores",

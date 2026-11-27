@@ -16,23 +16,20 @@ Abre <http://127.0.0.1:4173/>. También funciona con `npx serve` o cualquier ser
 
 > Al abrir `index.html` directamente con `file://` algunas funciones pueden verse limitadas por el navegador. Usa un servidor local.
 
-## Activar el envío automático de emails (importante)
+## Envío automático de emails
 
-El formulario usa [FormSubmit](https://formsubmit.co/) con el endpoint:
+El proveedor principal es [Web3Forms](https://web3forms.com/): gratuito, 250 envíos/mes y sin activaciones posteriores.
 
-```
-https://formsubmit.co/ajax/saltatueventos@gmail.com
-```
+**Configuración única (2 minutos):**
 
-**La primera vez hay que activarlo:**
+1. Entra en <https://web3forms.com/> y pulsa **Create your Form**.
+2. Escribe `saltatueventos@gmail.com` y verifica el email.
+3. Te llegará un **Access Key**. Cópiala.
+4. Pégala en `js/config.js`, en `web3formsAccessKey`.
 
-1. Envía una solicitud de prueba desde la web (o visita <https://formsubmit.co/saltatueventos@gmail.com>).
-2. FormSubmit enviará un email de confirmación a `saltatueventos@gmail.com`.
-3. Abre ese email y pulsa el enlace de activación.
+Con eso, cada solicitud llegará automáticamente a `saltatueventos@gmail.com` con: datos de contacto, fecha/hora/duración del evento, dirección, número de invitados, servicios seleccionados, total estimado y observaciones.
 
-Después de eso, cada solicitud llegará automáticamente a la bandeja de entrada con: datos de contacto, fecha/hora/duración del evento, dirección, número de invitados, servicios seleccionados, total estimado y observaciones.
-
-Si el envío automático falla (por ejemplo, antes de activar FormSubmit), la web muestra opciones de respaldo: abrir la solicitud en tu app de correo, copiar el resumen al portapapeles o descargarlo como archivo de texto.
+Si no hay clave configurada, la web usa FormSubmit como respaldo (que requiere activar una vez el enlace «Activate Form» que envía a la misma bandeja). Si aun así falla el envío automático, el checkout ofrece opciones manuales: abrir la solicitud en tu app de correo, copiar el resumen al portapapeles o descargarlo como archivo de texto.
 
 ## Personalizar
 
