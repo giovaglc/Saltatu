@@ -9,7 +9,7 @@ window.SALTATU_CONFIG = {
   /* Proveedor principal: Web3Forms (gratuito, 250 envíos/mes, sin activación
      adicional). Pega aquí el access_key que recibirás en
      saltatueventos@gmail.com al crear el formulario en https://web3forms.com/ */
-  web3formsAccessKey: "",
+  web3formsAccessKey: "e4f8269e-0179-4ed4-b923-aaf6863cfe5a",
   web3formsEndpoint: "https://api.web3forms.com/submit",
 
   /* Respaldo: FormSubmit. Se usa solo si no hay clave de Web3Forms.
