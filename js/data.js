@@ -23,11 +23,11 @@ window.SALTATU_PRODUCTS = [
     badgeTone: "pink",
     short: "Colorido y compacto, ideal para los más pequeños y espacios reducidos.",
     description:
-      "Un castillo hinchable lleno de color, pensado para espacios reducidos y para que los más pequeños salten a gusto. Incluye zona de salto y tobogán.",
+      "Un castillo hinchable lleno de color, pensado para espacios reducidos y para que los más pequeños salten a gusto. Incluye zona de salto y juegos interiores.",
     meta: ["4,5 × 3,5 × 3,5 m de alto", "Sin monitor"],
     features: [
       "Diseño compacto para patios y jardines",
-      "Zona de salto y tobogán",
+      "Zona de salto y juegos interiores",
       "Montaje cuidado y material revisado"
     ]
   },
@@ -79,17 +79,16 @@ window.SALTATU_PRODUCTS = [
     unit: "alquiler",
     qtyUnit: "unidad",
     image: "assets/img/acuatico.jpg",
-    badge: "Próximamente",
+    badge: "Novedad",
     badgeTone: "cyan",
-    comingSoon: true,
     short: "Tobogán amarillo con piscina de agua integrada y base acolchada.",
     description:
-      "La novedad de la temporada: tobogán amarillo con piscina de agua integrada, laterales rojos y base acolchada. Consúltanos disponibilidad para tu fecha.",
+      "Novedad de la temporada: tobogán amarillo con piscina de agua integrada, laterales rojos y base acolchada. Lo tenemos disponible para tu fecha.",
     meta: ["Con piscina de agua", "Base acolchada"],
     features: [
       "Piscina de agua integrada",
       "Tobogán amarillo de gran tamaño",
-      "Disponible próximamente"
+      "Disponible ya · novedad"
     ]
   },
   {
@@ -267,76 +266,100 @@ window.SALTATU_PRODUCTS = [
     ]
   },
   {
+    id: "sorpresas-proximamente",
+    name: "Más sorpresas próximamente",
+    category: "monitores",
+    price: 0,
+    priceText: "Próximamente",
+    qtyUnit: "pack",
+    consult: true,
+    art: "games",
+    emoji: "🎲",
+    artLabel: "Novedades",
+    badge: "Muy pronto",
+    badgeTone: "cyan",
+    short: "Casetas con juegos pequeños: explotar globos, encestar bolas, tirar anillas y más.",
+    description:
+      "Próximamente tendremos más cosas: casetas con juegos pequeños como explotar globos, encestar bolas, tirar anillas y otros juegos sorpresa. Escríbenos si quieres que te avisemos cuando estén disponibles.",
+    meta: ["Próximamente", "A consultar"],
+    features: [
+      "Casetas con juegos pequeños",
+      "Explotar globos, encestar bolas, tirar anillas",
+      "Más novedades muy pronto"
+    ],
+    cartNote: "Novedad próxima. Te escribimos para contarte cuándo está disponible."
+  },
+  {
     id: "torre-globos",
-    name: "Torre de globos",
+    name: "Torre de globos con número",
     category: "decoracion",
-    price: 50,
+    price: 80,
     pricePrefix: "Desde",
     unit: "unidad",
     qtyUnit: "unidad",
     image: "assets/img/globos-torre.jpg",
     badge: "18 años",
     badgeTone: "pink",
-    short: "Torre de globos personalizada con la edad o el motivo de la celebración.",
+    short: "Torre de globos con el número de la edad, lista para la foto del cumpleaños.",
     description:
-      "Torre de globos a juego con la temática de tu fiesta: números, nombres, colores y detalles personalizados. El centro de atención perfecto para la foto de cumpleaños.",
-    meta: ["Desde 50 €", "Personalizable"],
+      "Torre de globos con el número de la edad (como la del 18) y globos a juego con la temática de tu fiesta. El centro de atención perfecto para la foto de cumpleaños.",
+    meta: ["Desde 80 €", "Con número personalizado"],
     features: [
-      "Diseño a medida con la temática elegida",
-      "Ideal como centro de la fiesta",
-      "Se entrega montada en tu evento"
-    ],
-    cartNote: "Precio orientativo desde 50 €. Confirmamos el diseño y el importe final por email."
-  },
-  {
-    id: "arco-blanco-negro",
-    name: "Arco de globos blanco y negro",
-    category: "decoracion",
-    price: 80,
-    pricePrefix: "Desde",
-    unit: "unidad",
-    qtyUnit: "unidad",
-    image: "assets/img/globos-blanco-negro.jpg",
-    badge: "Elegante",
-    badgeTone: "purple",
-    short: "Arco blanco y negro con banderín, ideal para bodas y eventos elegantes.",
-    description:
-      "Arco de globos en blanco y negro con banderín personalizado. Una entrada elegante y muy fotogénica para bodas, comuniones y fiestas de mayores.",
-    meta: ["Desde 80 €", "Con banderín"],
-    features: [
-      "Globos blanco y negro",
-      "Banderín a juego con el evento",
-      "Perfecto para la entrada y el photo call"
+      "Número de la edad incluido",
+      "Colores a juego con la temática",
+      "Ideal como centro de la fiesta"
     ],
     cartNote: "Precio orientativo desde 80 €. Confirmamos el diseño y el importe final por email."
   },
   {
-    id: "arco-rosa",
-    name: "Arco de globos rosa y lila",
+    id: "arco-blanco-negro",
+    name: "Arco de globos básico",
     category: "decoracion",
-    price: 90,
+    price: 70,
+    pricePrefix: "Desde",
+    unit: "unidad",
+    qtyUnit: "unidad",
+    image: "assets/img/globos-blanco-negro.jpg",
+    badge: "A cualquier color",
+    badgeTone: "purple",
+    short: "El arco básico, disponible en cualquier color y con banderín a juego.",
+    description:
+      "Arco de globos básico, disponible en cualquier color (no solo blanco y negro). Con banderín personalizado: una entrada sencilla y muy fotogénica para bodas, comuniones y fiestas de mayores.",
+    meta: ["Desde 70 €", "Cualquier color"],
+    features: [
+      "Disponible en cualquier color",
+      "Banderín a juego con el evento",
+      "Perfecto para la entrada y el photo call"
+    ],
+    cartNote: "Precio orientativo desde 70 €. Confirmamos el color, el diseño y el importe final por email."
+  },
+  {
+    id: "arco-rosa",
+    name: "Arco de globos personalizado",
+    category: "decoracion",
+    price: 95,
     pricePrefix: "Desde",
     unit: "unidad",
     qtyUnit: "unidad",
     image: "assets/img/globos-rosa.jpg",
-    badge: "Favorito",
+    badge: "Cualquier color",
     badgeTone: "pink",
-    short: "Arco rosa y lila con números y corazones para cumpleaños inolvidables.",
+    short: "Arco con números y corazones, en cualquier color, para chicas y chicos.",
     description:
-      "Arco de globos en tonos rosa y lila con números y corazones. El marco perfecto para cumpleaños, fiestas de chicas y rincones de fotos llenos de color.",
-    meta: ["Desde 90 €", "Con números y corazones"],
+      "Arco de globos con números y corazones, disponible en cualquier color. Vale tanto para fiestas de chicas como de chicos: dinos los colores y te lo preparamos a medida.",
+    meta: ["Desde 95 €", "Cualquier color"],
     features: [
-      "Colores rosa y lila",
+      "Disponible en cualquier color",
       "Números y corazones incluidos",
-      "Ideal para cumpleaños y fotos"
+      "Ideal para fiestas de chicas y chicos"
     ],
-    cartNote: "Precio orientativo desde 90 €. Confirmamos el diseño y el importe final por email."
+    cartNote: "Precio orientativo desde 95 €. Confirmamos el color, el diseño y el importe final por email."
   },
   {
     id: "arco-racing",
     name: "Arco de globos racing",
     category: "decoracion",
-    price: 110,
+    price: 95,
     pricePrefix: "Desde",
     unit: "unidad",
     qtyUnit: "unidad",
@@ -346,13 +369,13 @@ window.SALTATU_PRODUCTS = [
     short: "Arco rojo, negro y plateado con detalles de carreras para los fans del motor.",
     description:
       "Arco de globos rojo, negro y plateado con detalles de carreras. La entrada ideal para cumpleaños temáticos de coches, motos y velocidad.",
-    meta: ["Desde 110 €", "Temática racing"],
+    meta: ["Desde 95 €", "Temática racing"],
     features: [
       "Globos rojo, negro y plateado",
       "Detalles de carreras",
       "Personalizable con el nombre del cumpleañero"
     ],
-    cartNote: "Precio orientativo desde 110 €. Confirmamos el diseño y el importe final por email."
+    cartNote: "Precio orientativo desde 95 €. Confirmamos el diseño y el importe final por email."
   },
   {
     id: "arco-arcoiris",
@@ -378,24 +401,26 @@ window.SALTATU_PRODUCTS = [
   },
   {
     id: "decoracion",
-    name: "Decoración con globos y candy bar",
+    name: "Candy bar",
     category: "decoracion",
     price: 3,
     pricePrefix: "Desde",
     unit: "/ persona",
     qtyUnit: "persona",
     consult: true,
-    image: "assets/img/globos-rosa.jpg",
+    art: "magic",
+    emoji: "🍬",
+    artLabel: "Mesa dulce",
     badge: "A medida",
     badgeTone: "pink",
-    short: "Diseños personalizados según la temática, con mesa dulce incluida.",
+    short: "Mesa dulce personalizada según la temática de tu fiesta.",
     description:
-      "Decoración con globos y mesas dulces (candy bar) con diseños personalizados según la temática de tu fiesta. Cuéntanos tu idea y te preparamos un presupuesto a medida.",
+      "Candy bar o mesa dulce montada a juego con la temática de tu fiesta. Sin globos: solo dulces, bandejas y decoración de la mesa. Cuéntanos tu idea y te preparamos un presupuesto a medida.",
     meta: ["Desde 3 €/persona", "Presupuesto personalizado"],
     features: [
-      "Diseño personalizado según temática",
-      "Decoración con globos",
-      "Candy bar incluida"
+      "Mesa dulce personalizada",
+      "Dulces y bandejas a juego con la temática",
+      "Sin decoración de globos"
     ],
     cartNote: "Precio a consultar según diseño y número de personas."
   },
@@ -410,7 +435,7 @@ window.SALTATU_PRODUCTS = [
     image: "assets/img/globos-blanco-negro.jpg",
     badge: "Recuerdo",
     badgeTone: "purple",
-    short: "El rincón perfecto para que tus invitados se lleven un recuerdo fotográfico.",
+    short: "El rincón perfecto para tus fotos. Foto del montaje próximamente.",
     description:
       "El rincón perfecto para que los asistentes se lleven un recuerdo fotográfico. Precio entre 250 y 400 € según las horas (2–3 h) y el diseño elegido.",
     meta: ["2–3 horas", "Entre 250 y 400 €"],

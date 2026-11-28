@@ -149,6 +149,7 @@
   }
 
   function priceText(product) {
+    if (product.priceText) return `${product.priceText}${product.unit ? ` ${product.unit}` : ""}`;
     return `${formatPrice(product.price)}${product.unit ? ` ${product.unit}` : ""}`;
   }
 
@@ -218,6 +219,10 @@
     $$('[data-config="area"]').forEach((el) => {
       el.textContent = CFG.area;
     });
+    $$('[data-config="phone"]').forEach((el) => {
+      el.textContent = CFG.phone || "";
+      if (el.tagName === "A") el.setAttribute("href", `tel:${String(CFG.phone || "").replace(/\s+/g, "")}`);
+    });
     $$("[data-email-link]").forEach((el) => {
       const href = el.getAttribute("href") || "";
       if (!href || href.startsWith("mailto:")) {
@@ -251,6 +256,9 @@
   }
 
   function priceHTML(product) {
+    if (product.priceText) {
+      return `<span class="price-value">${escapeHTML(product.priceText)}</span>`;
+    }
     return `
       ${product.pricePrefix ? `<span class="price-prefix">${escapeHTML(product.pricePrefix)}</span>` : ""}
       <span class="price-value">${formatPrice(product.price)}</span>
@@ -786,7 +794,7 @@
 
     const notes = [];
     if (hasConsult) notes.push("Incluye servicios a presupuestar.");
-    if (hasComing) notes.push("Incluye el tobogán acuático, pendiente de disponibilidad.");
+    if (hasComing) notes.push("Incluye novedades próximamente.");
     const totalFull = `${totalText}${notes.length ? ` (${notes.join(" ")})` : ""}`;
 
     const summaryText = [
@@ -814,6 +822,7 @@
       itemsText || "—",
       "",
       `TOTAL ESTIMADO: ${totalFull}`,
+      "RESERVA: 50 €, descontada del total.",
       "",
       "OBSERVACIONES",
       data.mensaje || "—",
@@ -840,6 +849,7 @@
       "Número de adultos": data.adultos || "0",
       "Servicios contratados": itemsText,
       "Total estimado": totalFull,
+      "Reserva": "50 €, descontada del total",
       "Observaciones": data.mensaje || "—",
       "Referencia": reference,
       "Origen": "Web Saltatu"

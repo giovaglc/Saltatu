@@ -21,7 +21,7 @@ window.SALTATU_CONFIG = {
   responseTime: "Te respondemos lo antes posible",
 
   /* Opcionales: déjalos vacíos si no quieres mostrarlos. */
-  phone: "",
+  phone: "+34 685 49 50 50",
   whatsapp: "",
   instagram: "",
 
